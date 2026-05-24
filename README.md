@@ -1,4 +1,4 @@
-# khoaluantotnghiep - Enhancing Reasoning and Search Capabilities of Language Agents via Self-Evolving Search Agents
+# Enhancing Reasoning and Search Capabilities of Language Agents Through Self-Evolving Search Agents
 
 **Khóa luận tốt nghiệp Đại học - Trí tuệ Nhân tạo**  
 **Sinh viên:** Vũ Minh Đức  
